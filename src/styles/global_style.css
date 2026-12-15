@@ -1,0 +1,60 @@
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  interpolate-size: allow-keywords;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2 {
+  line-height: 1.25;
+}
+
+p,
+li {
+  text-wrap: pretty;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1 {
+  font-family: "Nunito", sans-serif;
+  font-weight: bold;
+  font-size: 48px;
+}
+
+/* h2 {
+  font-family: "Lilita One", sans-serif;
+  font-style: normal;
+  font-size: 25px;
+} */
+
+h2 {
+  font-family: "Nunito", sans-serif;
+  font-style: normal;
+  font-size: 25px;
+}
+
+p {
+  font-family: "DM Sans", sans-serif;
+  font-size: 16px;
+}
+
+a {
+  font-family: "DM Sans", sans-serif;
+  font-weight: bold;
+  font-size: 16px;
+}

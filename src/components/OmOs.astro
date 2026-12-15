@@ -1,0 +1,72 @@
+---
+import OmHero from "./OmHero.astro";
+import SponserCard from "./SponserCard.astro";
+import { Image } from "astro:assets";
+import spon1 from "../images/fillway.png";
+import Diafarm from "../images/Diafarm.png";
+import Diacalm from "../images/Diacalm.png";
+import Purina from "../images/Purina.png";
+import TheEssential from "../images/TheEssential.png";
+import vetpro from "../images/Vetpro.png";
+
+import orian from "../images/Orionpharma.png";
+import virbac from "../images/Virbac.png";
+import maxiZoo from "../images/maxiZoo.png";
+import agria from "../images/agria.png";
+import farumS from "../images/farumS.png";
+import royalCanin from "../images/royalCanin.png";
+
+import GrundtvigsDyreklinik from "../images/GrundtvigsDyreklinik.png";
+import Centrumdyreklinik from "../images/Centrumdyreklinik.png";
+import VestamagerDyreklinik from "../images/VestamagerDyreklinik.png";
+import essentialFood from "../images/essentialFood.png";
+---
+
+<main>
+  <OmHero />
+  <h2>VORES SPONSORE</h2>
+  <div class="cards">
+    <SponserCard class="spon" text="Tusinde tak til Feliway for at støtte os med duft feromoner til de stressede og nervøse katte. De er super effektive." img={spon1} />
+    <SponserCard class="spon" text="Tusinde tak til Diafarm for at støtte os med Diacalm som er meget effektivt til de stressede og nervøse katte. også super god til fx Nytårsaften." img={Diafarm} />
+    <SponserCard class="spon" text="Tak til Diacalm for at give os en flot pris på deres helt fantastiske mælkeerstatning Lactikitten til de moderløse killinger, samt de killinger hvor missemor ikke kan producere nok mælk. Killingerne slubrer det i sig med stort velbehag." img={Diacalm} />
+    <SponserCard class="spon" text="Tusinde tak til Purina Danmark som er vores partner. Vi er jer evigt taknemmelige for jeres kæmpe store støtte med lækkert og indbydende foder til de mange evigt sultne missere." img={Purina} />
+    <SponserCard text="Tusinde tak til The essential foods for at være vores nye samarbejdspartner. Jeres kornfrie foder er så lækkert og fuld af næring og virkelig godt til de katte der oftest har gået ude i lang tid uden nok næring." img={TheEssential} />
+    <SponserCard text="Tusinde tak til Vetpro Vetfamily for jeres langvarige kontinuerlige støtte af lækkert kattefoder til vores killinger og voksne katte. Jeres støtte betyder alverden for os." img={vetpro} />
+    <SponserCard text="Tusinde tak til Orion pharma health for jeres lækre produkter til vores katte. Aptus Nutrisal er et produkt til genoprettelse af væske- og elektrolytbalancen hos hund og kat. Produktet er i pulverform og skal blandes med vand." img={orian} />
+    <SponserCard text="Tusinde tak til Virbac for at støtte os med super lækkert kattefoder." img={virbac} />
+    <SponserCard text="Tusind tak til Maxi Zoo Hundige for at donere foder og udstyr." img={maxiZoo} />
+    <SponserCard text="Tusind tak til Agria forsikring for de lækre pote-tæpper hver kat kan tage med sig til nyt hjem.Vi kan klart anbefale at forsikre din kat." img={agria} />
+    <SponserCard text="Tusind tak til Farum spejdere.Tak for at samle udstyr til os.Besøg deres store loppemarked 1 lørdag i måneden." img={farumS} />
+    <SponserCard text="Tusind tak til Royal Canin for startpakke til hver en kat." img={royalCanin} />
+  </div>
+
+  <h2>VORES SAMARBEJDSPARTNERE</h2>
+  <div class="cards">
+    <SponserCard text="Grundtvigs DyreklinikTuborgvej 266 B2400 København NTlf nr 21 62 85 42" img={GrundtvigsDyreklinik} />
+    <SponserCard text="Centrum dyreklinikFrederiksberg Allé 6 C-E,Frederiksberg 1820Tlf nr 33 31 12 80" img={Centrumdyreklinik} />
+    <SponserCard text="Vestamager DyreklinikUgandavej 1112770 KastrupTlf nr 31 11 13 12" img={VestamagerDyreklinik} />
+    <SponserCard text="Royal Canin" img={royalCanin} />
+    <SponserCard text="Purina" img={Purina} />
+    <SponserCard text="Essential Foods" img={essentialFood} />
+  </div>
+</main>
+
+<style>
+  h2 {
+    width: fit-content;
+    margin: auto;
+    margin-top: 60px;
+    margin-bottom: 12px;
+  }
+
+  .cards {
+  }
+
+  @media (min-width: 600px) {
+    .cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      padding: 30px;
+    }
+  }
+</style>

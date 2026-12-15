@@ -1,0 +1,27 @@
+:root {
+  --Mainbackground_color: #faece0;
+  --SubBackground_color: #d2b69c;
+
+  --greenBnt: #98a471;
+
+  --pinkBnt: #f2c6e6;
+  --pinkHoverBnt: #dfa3cc;
+
+  --DarkGreen: #6b6837;
+
+  --black: #000000;
+
+  --whiteCard: #ffffff;
+}
+
+body {
+  background-color: var(--Mainbackground_color);
+}
+
+header {
+  background-color: var(--SubBackground_color);
+}
+
+footer {
+  background-color: var(--SubBackground_color);
+}

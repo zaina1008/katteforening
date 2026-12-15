@@ -1,0 +1,41 @@
+---
+const { text, img } = Astro.props;
+import { Image } from "astro:assets";
+---
+
+<article>
+  <div class="p">
+    <p>{text}</p>
+  </div>
+  <div>
+    <Image src={img} alt=`billede af ${text}` />
+  </div>
+</article>
+
+<style>
+  article {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: var(--whiteCard);
+    width: 95%;
+    margin: auto;
+    padding: 20px;
+    margin-bottom: 30px;
+  }
+
+  /* .p {
+    width: fit-content;
+    margin: auto;
+  } */
+
+  p {
+    width: 85%;
+    margin: auto;
+    margin-top: 22px;
+  }
+
+  @media (min-width: 600px) {
+    article {
+    }
+  }
+</style>
