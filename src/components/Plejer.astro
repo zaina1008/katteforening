@@ -1,0 +1,130 @@
+---
+import { Image } from "astro:assets"
+import plejebox from "../images/catIndexBox.png"
+---
+
+<section class="plejer-card">
+
+  <div class="plejer-text">
+    <div>
+    <h2>BLIV PLEJER</h2>
+
+    <p>
+      Dit bidrag gør en forskel<br />
+      for katte i nød
+    </p>
+    </div>
+<div class="bnt">
+    <a href="stotOs/" class="plejer-button">
+      LÆS MERE
+    </a>
+    </div>
+    
+  </div>
+
+  <div class="plejer-image">
+    <img src={plejebox.src} alt="Kat i græsset" />
+  </div>
+
+</section>
+
+<style>
+  .plejer-card {
+    display: flex;
+    width: 100%;
+    max-width: 730px;
+    height: 180px;
+    margin: 40px auto;
+    background-color: var(--DarkGreen);
+    border-radius: 30px;
+    overflow: hidden;
+  }
+
+  
+  .plejer-text {
+    width: 46%;
+    padding: 22px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+
+  .plejer-text h2 {
+    color: white;
+    font-size: 25px;
+    margin: 0 0 3px;
+    font-weight: 700;
+  }
+
+  .plejer-text p {
+    color: var(--whiteCard);
+    font-size: 17px;
+    line-height: 1.35;
+    margin: 0 0 12px;
+  }
+
+  
+  .plejer-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 160px;
+    height: 46px;
+    background-color: var(--pinkBnt);
+    color: var(--black);
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.2s ease;
+  }
+
+  .plejer-button:hover {
+    background-color: var(--pinkHoverBnt);
+  }
+
+  
+  .plejer-image {
+    width: 54%;
+    height: 100%;
+  }
+
+  .plejer-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* Mobil */
+  @media (max-width: 800px) {
+    .plejer-card {
+      flex-direction: column;
+      height: auto;
+      max-width: 95%;
+    }
+
+    .plejer-text {
+      width: 100%;
+      padding: 25px;
+      display: flex;
+      flex-direction: row;
+      gap: 50px;
+    }
+
+    .plejer-image {
+      width: 100%;
+      height: 180px;
+    }
+.bnt{
+    width: fit-content;
+    margin: auto;
+}
+
+
+
+    
+  
+  }
+</style>
