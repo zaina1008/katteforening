@@ -1,0 +1,15 @@
+---
+const { id, name, age, info, price, regisering, image, gender } = Astro.props;
+---
+
+<article>
+  <a href="">
+    <img src={image} />
+    <h3>{name}</h3>
+    <p>{age}</p>
+    <p>{info}</p>
+    <p>pris: {price}</p>
+    <p>-{regisering}</p>
+    <p>{gender}</p>
+  </a>
+</article>
