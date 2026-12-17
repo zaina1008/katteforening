@@ -1,0 +1,42 @@
+---
+import { Image } from "astro:assets";
+import kat from "../images/stotOsHero.png";
+---
+
+<section class="hero" style={`background-image: url(${kat.src})`}>
+  <h1>STØT OS IDAG</h1>
+</section>
+
+<style>
+  .hero {
+    position: relative;
+    min-height: 580px;
+    width: 100%;
+    background-size: cover;
+    background-position: center 45%;
+    background-repeat: no-repeat;
+
+    overflow: hidden;
+  }
+
+  h1 {
+    color: var(--whiteCard);
+    font-size: 43px;
+    width: fit-content;
+    margin: auto;
+    margin-top: 70px;
+  }
+
+  @media (min-width: 800px) {
+    .hero {
+      display: flex;
+      padding: 0 100px;
+    }
+
+    h1 {
+      width: 270px;
+      margin: 150px 0;
+      text-align: left;
+    }
+  }
+</style>
