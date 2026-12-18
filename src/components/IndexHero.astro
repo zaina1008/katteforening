@@ -1,102 +1,97 @@
 ---
-import { Image } from "astro:assets"
+import { Image } from "astro:assets";
 
-import orangkat from"../images/catIndexHero.png"
-
+import orangkat from "../images/catIndexHero.png";
 ---
 
+<section class="hero" style={`background-image: url(${orangkat.src})`}>
+  <!-- <Image class="heroimage"src={orangkat} alt="orange kat" /> -->
 
-  <section class="hero" style={`background-image: url(${orangkat .src})`}>
-    <!-- <Image class="heroimage"src={orangkat} alt="orange kat" /> -->
+  <div class="hero-overlay"></div>
 
-    <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1>
+      VELKOMMEN TIL
+      <br />
+      KATTEFORENINGEN
+    </h1>
 
-    <div class="hero-content">
-      <h1>
-        VELKOMMEN TIL<br />
-        KATTEFORENINGEN
-      </h1>
+    <p>
+      Her hjælper vi vildtlevende
+      <br class="desktop-break" />
+      katte med et nyt liv
+    </p>
 
-      <p>
-        Her hjælper vi vildtlevende<br class="desktop-break" />
-        katte med et nyt liv
-      </p>
+    <div class="hero-buttons">
+      <a href="/omOs" class="button button-primary">
+        LÆS MERE
+      </a>
 
-      <div class="hero-buttons">
-        <a href="/omOs" class="button button-primary">
-          LÆS MERE
-        </a>
-
-        <a href="/adoption" class="button button-secondary">
-          ADOPTION
-        </a>
-      </div>
+      <a href="/adoption" class="button button-secondary">
+        ADOPTION
+      </a>
     </div>
-  </section>
+  </div>
+</section>
 
-  <style>
+<style>
+  .hero {
+    position: relative;
+    min-height: 580px;
+    width: 100%;
+    background-size: cover;
+    background-position: center 45%;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+  }
 
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+  }
 
-.hero {
-  position: relative;
-  min-height: 580px;
-  width: 100%;
-  background-size: cover;
-  background-position: center 45%;
-  background-repeat: no-repeat;
-  display: flex;
-  align-items: center;
-  overflow: hidden;
-}
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 60px 5%;
+    max-width: 650px;
+  }
 
-.hero-overlay {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-}
+  .hero-buttons {
+    display: flex;
+    gap: 15px;
+  }
 
-.hero-content {
-  position: relative;
-  z-index: 2;
-  padding: 60px 5%;
-  max-width: 650px;
-}
+  .button {
+    padding: 15px 32px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 900;
+    transition: transform 0.2s ease;
+    background-color: var(--greenBnt);
+  }
 
-.hero-buttons {
-  display: flex;
-  gap: 15px;
-}
+  .button:hover {
+    background-color: var(--DarkGreen);
+  }
 
-.button {
-  padding: 15px 32px;
-  border-radius: 40px;
-  text-decoration: none;
-  font-size: 13px;
-  font-weight: 900;
-  transition: transform 0.2s ease;
-  background-color: var(--greenBnt);
-}
-
-.button:hover {
-  background-color: var(--DarkGreen);
-}
-
-a{
+  a {
     color: var(--whiteCard);
-}
+  }
 
-.hero-content h1 {
+  .hero-content h1 {
     margin-bottom: 24px;
-}
+  }
 
-.hero-content p {
+  .hero-content p {
     margin-bottom: 35px;
-}
+  }
 
-
-/* for desktop ver */
-    @media (min-width: 800px;){
-
-    }
-  </style>
-
+  /* for desktop ver */
+  @media (min-width: 800px) {
+  }
+</style>
