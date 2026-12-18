@@ -1,15 +1,52 @@
 ---
-const { id, name, age, info, price, regisering, image, gender } = Astro.props;
+const { data } = Astro.props;
 ---
 
+<!-- const {(id, name, age, info, price, regisering, image, gender)} = Astro.props; -->
 <article>
-  <a href="">
-    <img src={image} />
-    <h3>{name}</h3>
-    <p>{age}</p>
-    <p>{info}</p>
-    <p>pris: {price}</p>
-    <p>-{regisering}</p>
-    <p>{gender}</p>
+  <a href={`/katte/${data.id}`}>
+    <img src={data.image} />
+    <h3>{data.name}</h3>
+    <p>{data.age}</p>
+    <div class="læs">
+      <a href={`/katte/${data.id}`}>Læs mere</a>
+    </div>
   </a>
 </article>
+<style>
+  article {
+    width: 80%;
+    margin: auto;
+    margin-block: 20px;
+    background-color: var(--whiteCard);
+    padding: 20px;
+    padding-bottom: 40px;
+    height: fit-content;
+    border-radius: 10px;
+  }
+
+  article img {
+    border-radius: 10px;
+  }
+
+  a {
+    text-decoration: none;
+    color: black;
+  }
+
+  h3 {
+    margin: 20px 0 7px;
+  }
+
+  .læs {
+    margin-top: 20px;
+    color: var(--greenBnt);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    transition: transform 0.3s ease;
+  }
+
+  .læs:hover {
+    transform: scale(1.1);
+  }
+</style>

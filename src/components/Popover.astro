@@ -1,0 +1,112 @@
+---
+import { Image } from "astro:assets";
+import kat from "../images/flowerCat.png";
+
+const { title, text, text2, link, popoverId } = Astro.props;
+---
+
+<div class="popover-container">
+  <button popovertarget={popoverId} class="pink-button">
+    LÆS MERE
+  </button>
+
+  <section id={popoverId} popover="auto" class="popup">
+    <button popovertarget={popoverId} popovertargetaction="hide" class="close">
+      ✕
+    </button>
+
+    <h1>{title}</h1>
+    <p>{text}</p>
+
+    <div class="grid">
+      <div>
+        <Image src={kat} alt="Kat" />
+      </div>
+
+      <div>
+        <p>{text2}</p>
+        <a href={link} target="_blank" class="apply">
+          ANSØG
+        </a>
+      </div>
+    </div>
+  </section>
+</div>
+<style>
+  .pink-button {
+    padding: 10px 15px;
+    border-radius: 20px;
+    margin-top: 10px;
+    background-color: var(--pinkBnt);
+    border: none;
+    cursor: pointer;
+  }
+
+  .pink-button:hover {
+    background-color: var(--pinkHoverBnt);
+  }
+
+  .popup {
+    width: 90%;
+    max-width: 500px;
+    padding: 25px;
+    border: none;
+    border-radius: 15px;
+    background-color: var(--whiteCard);
+    color: black;
+    margin: auto;
+    height: fit-content;
+  }
+
+  .popup::backdrop {
+    background-color: rgb(0 0 0 / 50%);
+  }
+
+  .popup img {
+    /* width: 150px; */
+  }
+
+  .close {
+    display: block;
+    margin-left: auto;
+    border: none;
+    background: transparent;
+    font-size: 20px;
+    cursor: pointer;
+  }
+
+  .apply {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 20px;
+    background-color: var(--pinkBnt);
+    color: white;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+  }
+  .apply:hover {
+    background-color: var(--pinkHoverBnt);
+  }
+  .grid {
+    background-color: var(--DarkGreen);
+    color: white;
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 20px;
+    padding: 15px 15px 15px 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+  }
+  .grid a {
+    color: black;
+  }
+
+  .grid p {
+    margin-bottom: 20px;
+  }
+  @media (min-width: 800px) {
+    .grid p {
+      margin-bottom: 40px;
+    }
+  }
+</style>

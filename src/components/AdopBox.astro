@@ -1,14 +1,12 @@
 ---
-import search from "../images/search.png"
-import ansog from "../images/ansogi.png"
-import house from "../images/smallHouse.png"
-import heart from "../images/smallHeart.png"
-import arrow from "../images/Arrow.png"
+import search from "../images/search.png";
+import ansog from "../images/ansogi.png";
+import house from "../images/smallHouse.png";
+import heart from "../images/smallHeart.png";
+import arrow from "../images/Arrow.png";
 ---
 
-
 <section class="adoption-box">
-
   <!-- VENSTRE SIDE: INFORMATION -->
   <div class="questions">
     <h2>Vi spørger ind til:</h2>
@@ -19,20 +17,20 @@ import arrow from "../images/Arrow.png"
       <li>hvor meget katten vil være alene i hverdagen</li>
       <li>om der er lukket altan eller anden sikker udeplads</li>
       <li>om du ønsker en indekat eller en inde/ude-kat</li>
-      <li>eller om du søger en gårdkat, der ikke nødvendigvis <br>
-        ønsker kontakt, men som gerne kommer for mad og ly</li>
+      <li>
+        eller om du søger en gårdkat, der ikke nødvendigvis <br />
+        ønsker kontakt, men som gerne kommer for mad og ly
+      </li>
     </ul>
   </div>
 
   <!-- HØJRE SIDE: ADOPTIONSPROCESSEN -->
   <div class="process-content">
-
     <div class="info">
       <h2>Adoptionsprocessen</h2>
     </div>
 
     <div class="procces">
-
       <div>
         <div class="color">
           <img src={search.src} alt="Søg efter kat" />
@@ -70,169 +68,162 @@ import arrow from "../images/Arrow.png"
         <h4>4. Få din kat</h4>
         <p>Tag din nye bedste ven med hjem</p>
       </div>
-
     </div>
   </div>
-
 </section>
 
 <style>
-
-/* DEN GRØNNE BOKS */
-.adoption-box {
-  display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
-  gap: 35px;
-  align-items: center;
-
-  width: 95%;
-  margin: 30px auto;
-  padding: 27px 28px;
-
-  background-color: #6B6837;
-  border-radius: 10px;
-  box-sizing: border-box;
-}
-
-/* VENSTRE INFORMATIONSBOKS */
-.questions {
-  background-color: white;
-  padding: 15px 25px;
-  box-sizing: border-box;
-  border-radius: 5px;
-}
-
-.questions h2 {
-  font-size: 25px;
-  margin: 0 0 5px;
-  color: black;
-}
-
-.questions ul {
-  padding-left: 17px;
-  margin: 0;
-}
-
-.questions li {
-  font-size: 15px;
-  line-height: 1.35;
-  color: black;
-}
-
-/* HØJRE SIDE */
-.process-content {
-  color: white;
-  text-align: center;
-}
-
-.info {
-  margin-bottom: 20px;
-}
-
-.info h2 {
-  color: white;
-  font-size: 30px;
-  margin: 0;
-}
-
-/* ADOPTIONSPROCESSEN */
-.procces {
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 10px;
-}
-
-.procces > div {
-  flex: 1;
-  min-width: 0;
-  text-align: center;
-}
-
-/* IKONERNES BAGGRUND */
-.color {
-  background-color: var(--SubBackground_color);
-  width: 80px;
-  height: 80px;
-  border-radius: 50%;
-
-  display: flex;
-  justify-content: center;
-  align-items: center;
-
-  margin: 0 auto 10px;
-}
-
-.color img {
-  width: 45px !important;
-  height: auto;
-  margin: 0 !important;
-}
-
-/* TEKST I PROCESSEN */
-.procces h4 {
-  color: white;
-  font-size: 14px;
-  margin: 0 auto 3px;
-}
-
-.procces p {
-  color: white;
-  font-size: 13px;
-  line-height: 1.4;
-  margin: 0 auto;
-}
-
-/* PILENE */
-.arrow {
-  display: block;
-  width: 35px;
-  height: auto;
-  margin: 20px 0 0;
-  filter: brightness(0) invert(1);
-}
-
-/* MOBIL */
-@media (max-width: 800px) {
-
+  /* DEN GRØNNE BOKS */
   .adoption-box {
-    grid-template-columns: 1fr;
-    gap: 30px;
-    padding: 20px;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 35px;
+    align-items: center;
+
+    width: 95%;
+    margin: 30px auto;
+    padding: 27px 28px;
+
+    background-color: #6b6837;
+    border-radius: 10px;
+    box-sizing: border-box;
   }
 
+  /* VENSTRE INFORMATIONSBOKS */
   .questions {
-    padding: 20px;
+    background-color: white;
+    padding: 15px 25px;
+    box-sizing: border-box;
+    border-radius: 5px;
   }
 
+  .questions h2 {
+    font-size: 25px;
+    margin: 0 0 5px;
+    color: black;
+  }
+
+  .questions ul {
+    padding-left: 17px;
+    margin: 0;
+  }
+
+  .questions li {
+    font-size: 15px;
+    line-height: 1.35;
+    color: black;
+  }
+
+  /* HØJRE SIDE */
   .process-content {
-    width: 100%;
+    color: white;
+    text-align: center;
+  }
+
+  .info {
+    margin-bottom: 20px;
   }
 
   .info h2 {
-    font-size: 25px;
+    color: white;
+    font-size: 30px;
+    margin: 0;
   }
 
+  /* ADOPTIONSPROCESSEN */
   .procces {
-    flex-direction: column;
-    align-items: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
   }
 
   .procces > div {
-    width: 100%;
-    margin-bottom: 15px;
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+  }
+
+  /* IKONERNES BAGGRUND */
+  .color {
+    background-color: var(--SubBackground_color);
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 0 auto 10px;
+  }
+
+  .color img {
+    width: 45px !important;
+    height: auto;
+    margin: 0 !important;
+  }
+
+  /* TEKST I PROCESSEN */
+  .procces h4 {
+    color: white;
+    font-size: 14px;
+    margin: 0 auto 3px;
   }
 
   .procces p {
-    max-width: 200px;
+    color: white;
+    font-size: 13px;
+    line-height: 1.4;
+    margin: 0 auto;
   }
 
+  /* PILENE */
   .arrow {
-    display: none;
+    display: block;
+    width: 35px;
+    height: auto;
+    margin: 20px 0 0;
+    filter: brightness(0) invert(1);
   }
-}
 
+  /* MOBIL */
+  @media (max-width: 800px) {
+    .adoption-box {
+      grid-template-columns: 1fr;
+      gap: 30px;
+      padding: 20px;
+    }
+
+    .questions {
+      padding: 20px;
+    }
+
+    .process-content {
+      width: 100%;
+    }
+
+    .info h2 {
+      font-size: 25px;
+    }
+
+    .procces {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .procces > div {
+      width: 100%;
+      margin-bottom: 15px;
+    }
+
+    .procces p {
+      max-width: 200px;
+    }
+
+    .arrow {
+      display: none;
+    }
+  }
 </style>
-
-

@@ -1,0 +1,113 @@
+---
+import CardKatte from "./CardKatte.astro";
+
+const url = "https://qeowfotymorxafxeknzp.supabase.co/rest/v1/";
+const katteTablename = "kattecards";
+
+const key = "sb_publishable_YCBfUK3Dk4O_3No05jZiIg_Dqfe9RbA";
+
+const options = {
+  headers: {
+    apiKey: key,
+  },
+};
+
+const katteResponse = await fetch(url + katteTablename, options);
+const katteData = await katteResponse.json();
+---
+
+<article>
+  <div class="info">
+    <h3>Katte til adoption</h3>
+    <h2>FIND DIN NYE VEN</h2>
+    <p class="first">Se vores katte som søger nyt hjem. Måske er det dig de har brug for?</p>
+    <p>Se alle katte for at finde det bedste match</p>
+    <button>
+      <a href="/adoption">SE ALLE KATTE</a>
+    </button>
+  </div>
+
+  <div class="grid_kat">
+    {katteData.slice(0, 3).map((katteData) => {
+      return <CardKatte data={katteData} />;
+    })}
+  </div>
+</article>
+
+<style>
+  article {
+    width: 90%;
+    margin: 50px auto 50px auto;
+  }
+
+  h3,
+  h2 {
+    width: fit-content;
+    margin: auto;
+  }
+
+  p {
+    display: block;
+    width: 80%;
+    margin: auto;
+  }
+
+  .first {
+    margin: 25px auto 15px auto;
+  }
+
+  button {
+    padding: 10px 25px;
+    border-radius: 40px;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+    background-color: var(--greenBnt);
+    height: fit-content;
+    border: none;
+    display: block;
+    width: fit-content;
+    margin: auto;
+    margin-top: 30px;
+  }
+
+  button:hover {
+    background-color: var(--DarkGreen);
+  }
+
+  button a {
+    text-decoration: none;
+    color: var(--whiteCard);
+  }
+  h3 {
+    margin-bottom: 5px;
+  }
+
+  @media (min-width: 800px) {
+    article {
+      display: grid;
+      grid-template-columns: 1fr 2.5fr;
+    }
+
+    .grid_kat {
+      display: grid;
+      grid-template-columns: auto auto auto;
+    }
+
+    h2 {
+      margin: 0 0 20px 0;
+    }
+    h3 {
+      margin: 25px 0 10px 0;
+    }
+
+    p {
+      margin: 0;
+    }
+    .first {
+      margin: 0 0 25px 0;
+    }
+    button {
+      margin: 50px 0 0 0;
+    }
+  }
+</style>

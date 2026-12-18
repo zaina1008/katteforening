@@ -1,23 +1,65 @@
 ---
-import  AdopBox from "./AdopBox.astro";
+import AdopBox from "./AdopBox.astro";
+import CardKatte from "./CardKatte.astro";
+
+const url = "https://qeowfotymorxafxeknzp.supabase.co/rest/v1/";
+const katteTablename = "kattecards";
+
+const key = "sb_publishable_YCBfUK3Dk4O_3No05jZiIg_Dqfe9RbA";
+
+const options = {
+  headers: {
+    apiKey: key,
+  },
+};
+
+const katteResponse = await fetch(url + katteTablename, options);
+const katteData = await katteResponse.json();
+
+console.log("katteData ", katteData);
 ---
+
 <main>
+  <div>
     <h1>KATTE TIL ADOPTION</h1>
     <h2>Her kan du se katte som er klar til adoption</h2>
+  </div>
 
- <AdopBox/>
+  <AdopBox />
 
+  <!-- <div class="grid_kat">
+    {katteData.map((katteData) => {
+      return <CardKatte id={katteData.id} image={katteData.image} name={katteData.name} age={katteData.age} />;
+    })}
+  </div> -->
+
+  <div class="grid_kat">
+    {katteData.map((katteData) => {
+      return <CardKatte data={katteData} />;
+    })}
+  </div>
 </main>
 
-
 <style>
-    h1 , h2{
-        width: fit-content;
-        margin: auto;
-    }
+  h1,
+  h2 {
+    width: fit-content;
+    margin: auto;
+  }
 
-    h1{
-        margin-block: 25px 15px;
+  h1 {
+    margin-block: 25px 15px;
+    font-size: 40px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  @media (min-width: 800px) {
+    .grid_kat {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
     }
+  }
 </style>
-

@@ -1,0 +1,99 @@
+---
+import { Image } from "astro:assets";
+import heart from "../images/smallHeart.png";
+import car from "../images/car.png";
+import medlem from "../images/medlem.png";
+import doner from "../images/Doner.png";
+import pack from "../images/packet.png";
+
+import Popover from "./Popover.astro";
+const { title, img, text, text2, button, popoverTitle, popoverText, popoverText2 } = Astro.props;
+---
+
+<article>
+  <div>
+    <h2>{title}</h2>
+  </div>
+
+  <div>
+    <Image src={img} alt=`billede af ${title}` />
+  </div>
+
+  <div class="box">
+    <p>{text}</p>
+
+    {text2?.includes("@") ? (
+      <a href={`mailto:${text2}`} class="email">
+        {text2}
+      </a>
+    ) : (
+      <p class="textp">{text2}</p>
+    )}
+
+    {button && <Popover title={popoverTitle} text={popoverText} text2={popoverText2} link={button} popoverId={`popover-${title}`} />}
+  </div>
+</article>
+
+<style>
+  article {
+    width: 93%;
+    height: auto;
+    margin: auto;
+    background-color: var(--DarkGreen);
+    margin: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px 10px;
+    border-radius: 10px;
+  }
+
+  h2 {
+    width: 100px;
+    font-size: 20px;
+    color: var(--whiteCard);
+  }
+  article img {
+    width: 70px;
+  }
+
+  .box {
+    width: 200px;
+  }
+  .email {
+    display: inline-block;
+
+    overflow-wrap: break-word;
+    font-size: 12.5px;
+    color: var(--whiteCard);
+  }
+
+  button {
+    padding: 10px 15px;
+    border-radius: 20px;
+    margin-top: 10px;
+    background-color: var(--pinkBnt);
+    border: none;
+  }
+  button:hover {
+    background-color: var(--pinkHoverBnt);
+  }
+
+  a {
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+  }
+  p {
+    color: var(--whiteCard);
+  }
+
+  .textp {
+    font-size: 25px;
+    font-weight: bold;
+    width: fit-content;
+    margin: auto;
+    margin-top: 5px;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+  }
+</style>
