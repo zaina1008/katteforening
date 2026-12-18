@@ -1,14 +1,13 @@
 ---
-import { Image } from "astro:assets"
-import logo from "../images/logo.png"
-import tiktok from "../images/tiktokIcon.png"
-import insta from "../images/instaIcon.png"
-import facebook from "../images/facbookIcon.png"
+import { Image } from "astro:assets";
+import logo from "../images/logo.png";
+import tiktok from "../images/tiktokIcon.png";
+import insta from "../images/instaIcon.png";
+import facebook from "../images/facbookIcon.png";
 ---
 
-<footer class="footer">
+<footer id="footer" class="footer">
   <div class="footer-content">
-
     <div class="footer-logo">
       <img src={logo.src} alt="Katteforeningen.dk logo" />
     </div>
@@ -17,9 +16,12 @@ import facebook from "../images/facbookIcon.png"
       <h2>KONTAKT</h2>
 
       <p>
-        Vi kan kontaktes via<br />
-        Facebook/Messenger<br />
-        og på mail:<br />
+        Vi kan kontaktes via
+        <br />
+        Facebook/Messenger
+        <br />
+        og på mail:
+        <br />
         info@katteforeningen.dk
       </p>
 
@@ -37,7 +39,6 @@ import facebook from "../images/facbookIcon.png"
         </a>
       </div>
     </div>
-
   </div>
 
   <div class="copyright">
@@ -145,4 +146,3 @@ import facebook from "../images/facbookIcon.png"
     }
   }
 </style>
-

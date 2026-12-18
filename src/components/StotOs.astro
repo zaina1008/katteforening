@@ -1,7 +1,91 @@
 ---
 import SHero from "./SHero.astro";
+import FiveCard from "./FiveCard.astro";
+import { Image } from "astro:assets";
+import heart from "../images/smallHeart.png";
+import car from "../images/car.png";
+import medlem from "../images/medlem.png";
+import doner from "../images/Doner.png";
+import pack from "../images/packet.png";
+
+const urlPlejer = "https://forms.gle/KRsknoHhjEjckztB9";
+const urlFrivilig = "https://forms.gle/ZHNTSuubXUdmn7F2A";
+const urlMedlem = "https://forms.gle/itMHL1jT769A36P57";
+const urlAdopt = "https://forms.gle/mo5bHCAoDBKnBZ9m6";
+const email = "donationer@katteforeningen.dk";
 ---
 
 <main>
   <SHero />
+
+  <div class="cardContainer">
+    <div class="card">
+      <FiveCard
+        title="BLIV PLEJER"
+        img={heart}
+        text="Har du plads, tid og lyst til at blive plejer?"
+        button={urlPlejer}
+        popoverTitle="BLIV PLEJER"
+        popoverText="Som plejefamilie hos Katteforeningen åbner man sit hjem for en kat, der har brug for omsorg, tryghed og kærlighed, indtil den finder et permanent hjem. Det kan eksempelvis være efterladte katte, kattemødre med killinger eller katte, der har brug for ekstra ro. Det kræver først og fremmest tid, overskud og et stort hjerte. Katteforeningen sørger for dyrlæge, rådgivning, foder og kattegrus, så man som plejefamilie får støtte gennem hele forløbet."
+        popoverText2="Overvejer du at 
+blive plejer?
+Send os en
+ansøgning"
+      />
+    </div>
+
+    <div class="card">
+      <FiveCard
+        title="BLIV
+FRIVILLIG"
+        img={car}
+        text="Vil du hjælpe med kørsel,
+sociale medier og andet?"
+        button={urlFrivilig}
+        popoverTitle="BLIV FRIVILLIG"
+
+        popoverText="Som frivillig hos Katteforeningen kan man hjælpe med at gøre en forskel for katte, der har brug for hjælp og omsorg. Der er mange forskellige måder at være frivillig på, blandt andet ved at køre katte til dyrlægen, hjælpe med sociale medier, udføre praktiske opgaver eller stå for administrativt arbejde. Man behøver ikke have erfaring med alt, og både lidt og meget tid er værdsat. Det vigtigste er, at man har lyst til at hjælpe og gøre en forskel for kattene."
+        popoverText2="Overvejer du at 
+blive frivillig?
+Send os en
+ansøgning"
+      />
+    </div>
+
+    <div class="card">
+      <FiveCard
+        title="BLIV
+MEDLEM"
+        img={medlem}
+        text="Vil du gerne blive medlem
+af Katteforeningen?"
+        button={urlMedlem}
+        popoverTitle="BLIV MEDLEM"
+
+        popoverText="Som medlem af Katteforeningen er man med til at støtte foreningens arbejde med at hjælpe herreløse og dumpede katte. Medlemskabet gælder for ét kalenderår, og man kan selv vælge mellem tre forskellige medlemskaber: bronze til 100 kr., sølv til 250 kr. eller guld til 500 kr. På den måde kan man bidrage økonomisk til, at Katteforeningen fortsat kan hjælpe katte, der har brug for omsorg og et nyt hjem."
+
+        popoverText2="Overvejer du at 
+blive medlem?
+Send os en
+ansøgning"
+      />
+    </div>
+
+    <div class="card">
+      <FiveCard class="notsure" title="DONER PENGE" img={doner} text="Doner penge til vores forening via MobilePay:" text2="12971" />
+    </div>
+
+    <div class="card">
+      <FiveCard class="notsure" title="DONER TING" img={pack} text="Har du ting liggende, du ikke længere skal bruge? Doner via:" text2="donationer@katteforeningen.dk" />
+    </div>
+  </div>
 </main>
+
+<style>
+  @media (min-width: 800px) {
+    .cardContainer {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+</style>
